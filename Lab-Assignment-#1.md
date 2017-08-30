@@ -1,6 +1,6 @@
 Lab Assignment #1
 
-For the step 1, I used StarUML to draw the class diagram. After reading the description, I created 7 classes: hospital, patient, doctor, team, ward and record. Obviously, patient class and doctor class inherit from person class, person class and hospital class can call each other.
+For the step 1, I used StarUML to draw the class diagram. After reading the description, I created 7 classes: hospital, patient, doctor, team, ward and record. Then, decided the relationship between classes. Obviously, patient class and doctor class inherit from person class, person class and hospital class can call each other. 
 
 For the step 2, first, I created 6 new issues and put them into Milestoen1 which starts on August 28 and dues on September 11. And then, I clicked board to create a board. Next, I closed two of the issues. Finally, I used Burndown to show the analytics result. For the step 3, I clicked Wiki and new page button to create a Wiki page.
 
