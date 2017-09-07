@@ -3,4 +3,4 @@
 
 1. Create Wireframes and a web application with at least 4 pages making a good transition from one page to other.
 the following diagrams is the Wireframes of the required web application.
-<image href="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture1.png"></image>
+<image src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture1.png"alt="">
