@@ -4,13 +4,22 @@
 <p>1. Create Wireframes and a web application with at least 4 pages making a good transition from one page to other.</p>
 </h2>
 <h2>
-<p>the following diagrams is the Wireframes of the required web application:</p>
-****Login page:****
+<p>the following diagrams are the Wireframes of the required web application:</p>
+Login page:
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture1.png" /></p>
-**Register page:**
+Register page:
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture2.png" /></p>
-**Home page:**
+Home page:
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture3.png" /></p>
-**Main page:**
+Main page:
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture4.png" /></p>
+</h2>
+<h2>
+this web application uses bootstrap frame and google map api.
+<a href="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/tree/master/Source/Lab2">Link to the source code</a>
+<p>the following pictures are the screenshoots of the web application.</p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture5.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture6.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture7.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture8.png" /></p>
 </h2>
