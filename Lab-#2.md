@@ -15,7 +15,7 @@ Main page:
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture4.png" /></p>
 </h2>
 <h2>
-<p>this web application uses bootstrap frame and google map api.</p>
+<p>this web application uses bootstrap frame to create a beautiful and concise webpage style. It also uses google map api to complete the required external web service function about map.</p>
 <p><a href="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/tree/master/Source/Lab2">Link to the source code</a></p>
 <p>the following pictures are the screenshoots of the web application.</p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Documentation/Lab2/picture5.png" /></p>
