@@ -6,6 +6,7 @@
 <h2>
 <p>1.OAuth Login & Registration</p>
 <p>Here's the screenshoot of task1, users can login the application by facebook account.</p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab3/Documentation/picture7.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab3/Documentation/picture1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab3/Documentation/picture2.png" /></p>
 </h2>
