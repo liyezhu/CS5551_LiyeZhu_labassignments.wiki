@@ -1,7 +1,7 @@
 ### **CS551 Advanced Software Engineering**
 ### **LAB ASSIGNMENT #3**
 <h2>
-
+<p><a href="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/tree/master/Lab3/Source">Link to the source code</a></p>
 </h2>
 <h2>
 <p>1.OAuth Login & Registration</p>
