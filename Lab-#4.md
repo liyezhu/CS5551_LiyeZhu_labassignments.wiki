@@ -20,6 +20,7 @@
 <p>Here's the screenshoot of task3, after users login the application, it will turn to a map which is provided by Google Android Map API.</p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab4/Documentation/picture3.png" /></p>
 </h2>
+<h2>
 <p>4.Application should have good UI/UX.</p>
 <p>To make a good UI, use Creatly to design the wireframe:</p>
 </h2>
