@@ -26,6 +26,6 @@
 </h2>
 <h2>
 <p>4.Application should have good UI/UX.</p>
-<p>To make a good UI, use Creatly to design the wireframe:</p>
+<p>To make a good UI, use Creatly to design the wireframe.</p>
 </h2>
 
