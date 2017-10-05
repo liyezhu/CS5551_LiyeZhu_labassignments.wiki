@@ -3,8 +3,7 @@
 <h2>
 <p>Complete the following tasks with Ionic Framework:</p>
 <p>1.Create an ionic application with a Home page having Mashup of at least Two Web Services(refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. Application should have good UI/UX.</p>
-<p>uClasify API and TMDb API are used in this lab.</p>
-<p>Here's the screenshoots:</p>
+<p>uClasify API and TMDb API are used in this lab.Here's the screenshoots:</p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab6/Documentation/picture1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab6/Documentation/picture2.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab6/Documentation/picture3.png" /></p>
