@@ -3,7 +3,7 @@
 <h2>
 <p>Extend your application created in Lab tutorial 6 with the following: </p>
 <p>1.Use at least one cordova plugin related to your project.</p>
-<p>Calendar is used in this project.</p>
+<p>Calendar plugin is used in this project. It will turn to calendar if user click the calendar button at top right corner.</p>
 </h2>
 <h2>
 <p>2.Use Yslow to analyse the performance of all your htmls.Deploy your application to your android device</p>
