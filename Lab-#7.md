@@ -6,7 +6,7 @@
 <p>Calendar plugin is used in this project. It will turn to calendar if user click the calendar button at top right corner.</p>
 </h2>
 <h2>
-<p>2.Use Yslow to analyse the performance of all your htmls.Deploy your application to your android device</p>
+<p>2.Use Yslow to analyse the performance of all your htmls.</p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab7/documentation/picture4.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab7/documentation/picture5.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab7/documentation/picture6.png" /></p>
