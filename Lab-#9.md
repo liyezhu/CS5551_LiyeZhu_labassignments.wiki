@@ -15,6 +15,7 @@
 <p>Here's the screenshots:</p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab9/documentation/picture3.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab9/documentation/picture4.png" /></p>
+<p><img src="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/blob/master/Lab9/documentation/picture5.png" /></p>
 </h2>
 <h2>
 <p><a href="https://github.com/liyezhu/CS5551_LiyeZhu_labassignments/tree/master/Lab9/source">Link to the source code</a></p>
